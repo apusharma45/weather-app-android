@@ -1,0 +1,186 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:id="@+id/rl_fragment_dashboard"
+    xmlns:tools="http://schemas.android.com/tools"
+    tools:context=".ui.dashboard.DashboardFragment"
+    android:background="@drawable/gradient_background2">
+
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:id="@+id/tvInfoHeading"
+        android:text="User Info"
+        android:gravity="center"
+        android:textStyle="bold"
+        android:textSize="35sp"
+        android:textColor="@color/black"
+        android:layout_marginTop="8dp"
+        />
+
+    <!-- Email Label -->
+    <TextView
+        android:id="@+id/textEmailLabel"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginStart="16dp"
+        android:layout_marginTop="16dp"
+        android:layout_below="@+id/tvInfoHeading"
+        android:text="Email:"
+        android:textSize="18sp"
+        android:textColor="#000000" />
+
+    <!-- Email EditText -->
+    <EditText
+        android:id="@+id/textEmail"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_below="@id/textEmailLabel"
+        android:layout_marginStart="16dp"
+        android:layout_marginEnd="16dp"
+        android:layout_marginTop="8dp"
+        android:background="@drawable/edit_text_background"
+        android:padding="10dp"
+        android:text="user@example.com"
+        android:textSize="16sp"
+        android:textColor="@color/black"
+        android:focusable="false"
+        android:clickable="false"/>
+
+    <!-- Name Label -->
+    <TextView
+        android:id="@+id/textNameLabel"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_below="@id/textEmail"
+        android:layout_marginStart="16dp"
+        android:layout_marginTop="14dp"
+        android:text="Name:"
+        android:textSize="18sp"
+        android:textColor="#000000" />
+
+    <!-- Name EditText -->
+    <EditText
+        android:id="@+id/textName"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_below="@id/textNameLabel"
+        android:layout_marginStart="16dp"
+        android:layout_marginEnd="16dp"
+        android:layout_marginTop="8dp"
+        android:background="@drawable/edit_text_background"
+        android:padding="10dp"
+        android:text="John Doe"
+        android:textSize="16sp"
+        android:textColor="@color/black"
+        android:focusable="false"
+        android:clickable="false"/>
+
+    <TextView
+        android:id="@+id/textPhoneLabel"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_below="@id/textName"
+        android:layout_marginStart="16dp"
+        android:layout_marginTop="20dp"
+        android:text="Phone Number:"
+        android:textSize="18sp"
+        android:textColor="#000000" />
+
+    <!-- Date of Birth EditText -->
+    <EditText
+        android:id="@+id/textPhone"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_below="@id/textPhoneLabel"
+        android:layout_marginStart="16dp"
+        android:layout_marginEnd="16dp"
+        android:layout_marginTop="8dp"
+        android:background="@drawable/edit_text_background"
+        android:padding="10dp"
+        android:text="4446358970"
+        android:textSize="16sp"
+        android:inputType="number"
+        android:textColor="@color/black"
+        android:focusable="false"
+        android:clickable="false" />
+
+    <!-- Date of Birth Label -->
+    <TextView
+        android:id="@+id/textDobLabel"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_below="@id/textPhone"
+        android:layout_marginStart="16dp"
+        android:layout_marginTop="20dp"
+        android:text="Date of Birth:"
+        android:textSize="18sp"
+        android:textColor="#000000" />
+
+    <!-- Date of Birth EditText -->
+    <EditText
+        android:id="@+id/textDob"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_below="@id/textDobLabel"
+        android:layout_marginStart="16dp"
+        android:layout_marginEnd="16dp"
+        android:layout_marginTop="8dp"
+        android:background="@drawable/edit_text_background"
+        android:padding="10dp"
+        android:text="01/01/1990"
+        android:textSize="16sp"
+        android:textColor="@color/black"
+        android:focusable="false"
+        android:clickable="false" />
+
+
+    <!-- Edit Button -->
+    <Button
+        android:id="@+id/btnEdit"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_below="@id/textDob"
+        android:layout_marginTop="20dp"
+        android:layout_centerHorizontal="true"
+        android:text="Edit"
+        android:textSize="16sp"
+        android:background="@drawable/button_background"
+        android:textColor="#FFFFFF"
+        android:backgroundTint="@android:color/holo_blue_dark" />
+
+    <!-- Delete Account Button -->
+
+    <Button
+        android:id="@+id/btnLogout"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_below="@id/btnEdit"
+        android:layout_marginTop="30dp"
+        android:layout_marginStart="20dp"
+        android:background="@android:color/transparent"
+        android:drawableLeft="@drawable/ic_logout"
+        android:drawablePadding="0dp"
+        android:padding="8dp"
+        android:text="Log Out"
+        android:textColor="#FF0000"
+        android:textSize="16sp" />
+
+
+    <Button
+        android:id="@+id/btnDeleteAccount"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_below="@id/btnEdit"
+        android:layout_marginTop="30dp"
+        android:layout_marginEnd="20dp"
+        android:layout_alignParentEnd="true"
+        android:text="Delete Account"
+        android:textSize="16sp"
+        android:textColor="#FF0000"
+        android:background="@android:color/transparent"
+        android:padding="8dp" />
+
+
+</RelativeLayout>
